@@ -1,6 +1,6 @@
 # Vatsal Goel
 
-**Founding Engineer @ [i4 Ops](https://i4ops.ai)** — building zero-exfiltration infrastructure security for the AI era.
+**Founding Engineer @ [i4 Ops](https://i4ops.ai) & [Haven TV](https://haventv.ai)** — building zero-exfiltration infrastructure security for the AI era, and a TV-based resident platform for apartment buildings.
 
 I work at the intersection of **infra security**, **cloud systems**, and **AI** — where the interesting problems live and most tools fall short. Currently focused on preventing sensitive data from quietly leaking through AI agents, insider access, and privilege creep before anyone notices.
 
@@ -20,6 +20,8 @@ I work at the intersection of **infra security**, **cloud systems**, and **AI** 
 ## What I'm Building
 
 **[i4 Ops](https://i4ops.ai)** — Real-time infrastructure monitoring + zero-exfiltration data security. We catch the quiet stuff: AI agents aggregating files, privilege creep, insider data hoarding — before it becomes an incident.
+
+**[Haven TV](https://haventv.ai)** — A resident app for apartment buildings that runs on the TV in each unit: repairs, packages, Wi-Fi and building services on one home screen, plus a staff dashboard. I built the Go back-office API (Redis, PostgreSQL), the native Kotlin Android TV and mobile apps, and the website.
 
 Stack: Python · Go · TypeScript · AWS · Kubernetes · Terraform
 
