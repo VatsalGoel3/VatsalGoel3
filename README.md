@@ -4,7 +4,7 @@
 
 I work at the intersection of **infra security**, **cloud systems**, and **AI** — where the interesting problems live and most tools fall short. Currently focused on preventing sensitive data from quietly leaking through AI agents, insider access, and privilege creep before anyone notices.
 
-📍 Salt Lake City, UT &nbsp;|&nbsp; 🌎 [vatsalgoel-portfolio.netlify.app](https://vatsalgoel-portfolio.netlify.app) &nbsp;|&nbsp; 💼 [linkedin.com/in/vatsal-goel3](https://linkedin.com/in/vatsal-goel3)
+📍 Remote &nbsp;|&nbsp; 🌎 [vatsalgoel-portfolio.netlify.app](https://vatsalgoel-portfolio.netlify.app) &nbsp;|&nbsp; 💼 [linkedin.com/in/vatsal-goel3](https://linkedin.com/in/vatsal-goel3)
 
 ---
 
@@ -14,7 +14,6 @@ I work at the intersection of **infra security**, **cloud systems**, and **AI** 
 |---|---|---|
 | [AWS Powertools for Lambda (Python)](https://github.com/aws-powertools/powertools-lambda-python) | ✅ Merged | Recognized in **v3.10.0 release notes** for production-ready schema contributions |
 | [AWS Powertools for Lambda (TypeScript)](https://github.com/aws-powertools/powertools-lambda-typescript) | ✅ Merged | Recognized in **multiple official release notes** for extensive contributions |
-| [OpenTelemetry Go SDK](https://github.com/open-telemetry/opentelemetry-go) | 🔄 In Progress | Working on 2 active issues — CNCF standard telemetry framework |
 
 ---
 
@@ -35,7 +34,7 @@ Fault-tolerant distributed KV store implementing the Raft consensus protocol —
 High-throughput DNS resolver handling 5K+ QPS with custom caching and recursive resolution.
 
 **[CineMatch](https://github.com/VatsalGoel3)**
-Full-stack AI recommendation engine — collaborative filtering + sentiment analysis. 30% accuracy improvement, 25% user retention boost.
+Full-stack AI recommendation engine — collaborative filtering + sentiment analysis.
 
 ---
 
